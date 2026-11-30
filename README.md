@@ -120,4 +120,4 @@ Frontend-applikationen behöver att [backend API:et](https://github.com/izab2500
 
 ## Videodemonstration
 
-[Labb 3 - videodemonstration](URL)
+[Labb 3 - videodemonstration](https://youtu.be/DA8pkby2fx0)
